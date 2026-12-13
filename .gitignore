@@ -1,0 +1,40 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# SQLite databases
+*.sqlite3
+*.sqlite3-journal
+
+# MySQL backups
+*.sql
+
+# Exported database records
+old_data.json
+
+# Confidential credentials
+.env
+.env.*
+!.env.example
+
+# Data transfer script
+transfer_data.py
+
+# User uploaded files
+media/
+
+# Generated static files
+staticfiles/
+
+# Editor settings
+.vscode/
+.idea/
+
+# Log files
+*.log

@@ -1,0 +1,1 @@
+{% extends 'portal/base.html' %}{% block content %}<article class="card p-4"><h1>{{ job.title }}</h1><p>{{ job.company }} · {{ job.location }}</p><div>{{ job.description|linebreaks }}</div><a class="btn btn-primary" href="{% url 'apply' job.pk %}">Apply now</a></article>{% endblock %}
